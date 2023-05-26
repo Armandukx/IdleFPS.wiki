@@ -4,4 +4,4 @@
 ## Getting Started
  * [IdleFPS `1.8.9`](https://github.com/Armandukx/IdleFPS/releases)
    * [Installing Forge](https://github.com/Armandukx/IdleFPS/wiki/Installation:-Forge)
-   * [Installing IdleFPS 1.8.9](https://github.com/Armandukx/IdleFPS/wiki/Installation:-IdleFPS -1.8.9)
+   * [Installing IdleFPS 1.8.9](https://github.com/Armandukx/IdleFPS/wiki/Installation:-IdleFPS-1.8.9)
