@@ -1,5 +1,5 @@
 <img src="https://i.imgur.com/0oLhTRF.png" width="128" height="128">
-<h6 align="left">IdleFPS Mod for Minecraft 1.8.9 (and soon 1.19.4+)</h6>
+<h6 align="left">IdleFPS Mod for Minecraft 1.8.9 & 1.12.2 (and soon 1.19.4+)</h6>
 
 ## Getting Started
  * [IdleTweaks `1.8.9`](https://github.com/Armandukx/IdleFPS/releases)
