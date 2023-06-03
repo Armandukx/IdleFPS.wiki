@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/0oLhTRF.png" width="170.666666667" height="170.666666667">
+<img src="https://i.imgur.com/0oLhTRF.png" width="170" height="170">
 <h6 align="left">IdleFPS Mod for Minecraft 1.8.9 (and soon 1.19.4+)</h6>
 
 ## Getting Started
